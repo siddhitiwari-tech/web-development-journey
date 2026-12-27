@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+    <style>
+        h1,
+        h2,
+        h3 {
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- <div>
+        <h1> Novell Services Login</h1>
+        <div action="">
+            <label for="name">Username: </label>
+            <input type="text" id="name"><br><br>
+            <label for="pass">Password: </label>
+            <input type="password" id="pass"><br><br>
+            <label for="city">City of Employeement: </label>
+            <input type="text" id="city"><br><br>
+            <label for="web">Web Server:</label>
+            <select name="" id="web">
+                <option value="" disabled selected>--choose a server--</option>
+                <option value="apache">Apache</option>
+                <option value="nginx">Nginx</option>
+                <option value="microsoft">Microsoft</option>
+                <option value="litespeed">Litespeed</option>
+                <option value="caddy">Caddy</option>
+            </select><br><br>
+            <div style="display: flex; align-items: center;">
+                <label style="width: 130px">Please specify your role:</label>
+                <div >
+
+
+                    <input type="radio" id="ad" name="role">
+                    <label for="ad">Admin</label><br>
+
+                    <input type="radio" id="eng" name="role">
+                    <label for="eng">Engineer</label><br>
+
+                    <input type="radio" id="mng" name="role">
+                    <label for="mng">Manager</label><br>
+
+                    <input type="radio" id="gst" name="role">
+                    <label for="gst">Guest</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <br><br>
+    <div style="display: flex; align-items: center;" ;>
+        <label for="check" style="width: 130px" ;>Single Sign-on to the folowing:</label>
+        
+        
+        <div >
+            
+            <input type="checkbox" id="single">
+            <label for="mail">Mail</label><br>
+            
+            <input type="checkbox" id="pay">
+            <label for="pay">Payroll</label><br>
+            
+            <input type="checkbox" id="self">
+            <label for="self">Self Services</label><br>
+        </div>
+    </div><br><br>
+    <div style="text-align: center;">
+        <button type="submit"> Login</button>
+        <button type="submit"> Reset</button>
+    </div>
+    </form>
+    </div> -->
+
+
+
+
+
+    <div>
+        <h1>Pete's Pizza Delivery</h1>
+        <h2>Online Order Form</h2>
+        <h3>* required fields</h3><br><br>
+
+        <form action="">
+            <fieldset>
+                <legend>Customer details</legend>
+
+                <label for="name">*Name:</label>
+                <input type="text" id="name"><br><br>
+
+                <label for="add">*Address:</label>
+                <input type="text" id="add"><br><br>
+
+                <label for="city">*Town/city:</label>
+                <input type="text" id="city"><br><br>
+
+                <label for="post">*Postcode:</label>
+                <input type="text" id="post"><br><br>
+
+                <label for="num">*Tel:</label>
+                <input type="text" id="num"><br><br>
+
+                <label for="mail">*Email:</label>
+                <input type="text" id="mail"><br><br>
+            </fieldset><br>
+            <div style="width:250px; height: 150px;">
+                <fieldset>
+                    <legend>Topping *</legend>
+
+                    <input type="radio" id="mar">
+                    <label for="mar">Margherita</label><br>
+
+                    <input type="radio" id="fou">
+                    <label for="fou">Four Seasons</label><br>
+
+                    <input type="radio" id="feast">
+                    <label for="feast">Meat Feast</label>
+                </fieldset>
+            </div>
+            <div style="width:250px;">
+                <fieldset>
+                    <legend>
+                        Size *
+                    </legend>
+                    <input type="radio" id="size">
+                    <label for="size">Small</label><br>
+
+                    <input type="radio" id="med">
+                    <label for="med">Medium</label><br>
+
+                    <input type="radio" id="lar">
+                    <label for="lar">Large</label>
+                </fieldset>
+            </div>
+
+            <div style="width:250px;">
+                <fieldset>
+                    <legend>
+                        Extras
+                    </legend>
+                    <input type="checkbox" id="mush">
+                    <label for="mush">Mushrooms</label><br>
+
+                    <input type="checkbox" id="green">
+                    <label for="green">Green peppers</label><br>
+
+                    <input type="checkbox" id="anch">
+                    <label for="anch">Anchovies</label><br>
+
+                    <input type="checkbox" id="ex">
+                    <label for="ex">Extra cheese</label>
+                </fieldset>
+            </div>
+
+            <div>
+                <fieldset>
+                    <legend>Delivery</legend>
+
+
+                    <label for="pref">Preferred delivery time: </label>
+                    <select id="pref">
+                        <option value="" disabled selected> -- : --</option>
+                        <option value="7:00 am">7:00 am</option>
+                        <option value="8:00 am" >8:00 am</option>
+                        <option value="9:00 am" > 9:00 am</option>
+                        <option value="10:00 am"> 10:00 am</option>
+                    </select>
+                    <br><br>
+                    <label for="inst">Delivery Instructions:</label><br>
+                    <input type="text" id="inst"> 
+                </fieldset><br><br>
+                <button type="submit">Submit Order</button>
+            </div>
+        </form>
+    </div>
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <h1>forms</h1>
+    <div>
+        <form action="thankyu.html" target="_blank">
+            <fieldset>
+                <legend>
+                    Enter your basic info:
+                </legend>
+
+
+                <label for="fullname">Name: </label>
+                <input type="text" id="fullname" placeholder="Enter your full name" required>
+                <br><br>
+
+                <label for="email">Email: </label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="pass">Password: </label>
+                <input type="password" id="pass" placeholder="Enter your password" required>
+                <br><br>
+
+
+                <label for="check">do you accept our terms and conditions? </label>
+                <input type="checkbox" id="check">
+                <br><br>
+
+                <label for="num">mobile number: </label>
+                <input type="number" id="num" placeholder="Enter your mobile number" required min="0">
+                <br><br>
+
+                <label for="gender">Gender: </label>
+                <label for="male">male </label>
+                <input type="radio" id="male" name="gender">
+                <label for="fem">female </label>
+                <input type="radio" id="fem" name="gender">
+                <br><br>
+
+                <br><br>
+
+                <label for="date">Date of birth: </label>
+                <input type="date" id="date" required>
+
+                <br><br>
+
+                <label for="file">choose file: </label>
+                <input type="file" id="file" required>
+
+                <button type="submit"> submit form</button>
+                <br><br>
+
+                <label for="city">Select your city:</label>
+
+                <select name="" id="city">
+                    <option value="delhi">delhi</option>
+                    <option value="mumbai">mumbai</option>
+                    <option value="noida">noida</option>
+                    <option value="kolkatta">kolkatta</option>
+                    <option value="jaipur">jaipur</option>
+                    <option value="jaunpur" selected>jaunpur</option>
+                </select>
+            </fieldset>
+        </form>
+    </div>
+</body>
+
+</html>
